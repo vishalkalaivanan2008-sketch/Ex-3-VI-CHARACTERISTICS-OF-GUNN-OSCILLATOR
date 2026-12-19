@@ -44,15 +44,17 @@ Connect VSWR to detector mount and note down the dB reading in VSWR meter for bo
 The difference of both dB reading of VSWR meter gives the modulation depth of PINmodulator.
 Note: After tuning the Gunn source, the procedure for VSWR & Impedance measurement depthof PIN modulator.
 
-## B.Observation: ( Include your own Table relevant to the Experiment) (Include Tabulation Part)
+## TABLE
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/fa5d27b1-4dba-4d0b-b846-e754ce2ae795" />
+## GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/3610762c-adfe-4540-a4dd-0686b8e5393b" />
 
-## C.Analysis of Results: (Write your own)
 
-(Include sample calculations/Display/plot/typical graph)
 
-## D.Conclusions: (Write your Own)
+## Results:
 
-## Precautions:
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2a227290-15ec-441b-8693-a86fe177fb5e" />
+
 
 • Check the connections before switching on the kit. • Connections should be done properly. • Observation should be taken properly.
 
