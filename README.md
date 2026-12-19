@@ -56,6 +56,3 @@ Note: After tuning the Gunn source, the procedure for VSWR & Impedance measureme
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/2a227290-15ec-441b-8693-a86fe177fb5e" />
 
 
-• Check the connections before switching on the kit. • Connections should be done properly. • Observation should be taken properly.
-
-## Result:
